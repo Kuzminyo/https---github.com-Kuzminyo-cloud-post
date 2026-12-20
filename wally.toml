@@ -1,0 +1,4 @@
+[dependencies]
+# Внешние библиотеки пока не используются (см. docs/DECISIONS.md).
+# Если понадобятся, добавляются здесь, например:
+# ProfileStore = "madstudios-ProfileStore@1.0.0"

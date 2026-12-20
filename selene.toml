@@ -1,0 +1,8 @@
+strict = true
+
+[source]
+include = ["src"]
+
+[options]
+#allow = []
+#disable = []

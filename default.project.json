@@ -1,0 +1,25 @@
+{
+	"$schema": "https://raw.githubusercontent.com/rojo-rbx/rojo/master/schema/default.project.json",
+	"name": "Облачная почта",
+	"targetProcess": "RobloxStudioBeta",
+	"servePort": 41667,
+	"defaultClass": "Script",
+	"tree": {
+		"ServerScriptService": {
+			"$path": "src/server"
+		},
+		"StarterPlayer": {
+			"StarterPlayerScripts": {
+				"$path": "src/client"
+			}
+		},
+		"ReplicatedStorage": {
+			"Shared": {
+				"$path": "src/shared"
+			}
+		},
+		"StarterGui": {
+			"$path": "build/ui"
+		}
+	}
+}
